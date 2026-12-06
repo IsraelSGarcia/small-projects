@@ -1,0 +1,4 @@
+clear && time g++ -o calculator calculator.cpp && ./calculator < calculator.in
+
+clear && ./calculator < calculator.in
+

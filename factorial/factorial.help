@@ -1,0 +1,1 @@
+clear && time g++ -o factorial factorial.cpp && time ./factorial
