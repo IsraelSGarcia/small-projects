@@ -1,6 +1,6 @@
 # Calculator
 
-C++ command-line calculator (`calculator.cpp`) with sample input (`calculator.in`) and help documentation (`calculator.help`).
+C++ expression evaluator (`calculator.cpp`) supporting arithmetic, powers (`^`), factorials (`!`), `exp`, percentages (`%`), and trigonometric functions, with sample input in `calculator.in` and usage notes in `calculator.help`.
 
 ## Build & Run
 
